@@ -4,6 +4,7 @@
 REVIEW；已核验 main@8e3ea42（PR #19 已合并）并收敛旧滞后状态，已按用户批准的路线 B 在独立分支完成单入口双编排规范与脚手架瘦身重构。
 
 ## PR或分支
+https://github.com/txytwist/ai-dev-handoff/pull/20
 分支：feat/slim-orchestrator-starter；基线：main@8e3ea42。
 
 ## 验证结果
