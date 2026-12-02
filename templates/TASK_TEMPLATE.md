@@ -1,6 +1,6 @@
 # Task / 任务
 
-任务字段模板；优先填写到Issue/PR，不要求日常新建任务文件。Issue不可用时暂存NEXT_TASK.md。
+任务字段模板；优先填写到 Issue/PR，不要求日常新建任务文件。Issue 不可用时暂存 `NEXT_TASK.md`。
 
 ## Status
 <PLANNED / APPROVED / IN_PROGRESS / REVIEW / CHANGES_REQUESTED / ACCEPTED>
@@ -24,4 +24,4 @@
 <实际命令/结果、未运行项；规划阶段写尚未运行>
 
 ## Next action
-<负责人、下一步；PR/Handoff 链接在执行后补回>
+<负责人与下一步；PR 链接在执行后补回>
