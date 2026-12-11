@@ -16,7 +16,7 @@ git diff --check
 
 仅依赖 Python 3 标准库，无需联网或安装第三方包。校验覆盖必需文件、活跃文档相对链接、共享模板字段、固定仓库 Skill 完整性、规范一致性及常见凭据特征；不验证外部链接、平台权限或穷尽秘密。
 
-PR 使用 [PR 模板](.github/pull_request_template.md)，交付 `REVIEW` 并等待用户审阅，不自行合并或发布。新项目规则使用 [可复用 AGENTS](templates/AGENTS.md)。许可证待决定，见 [LICENSE_PENDING.md](LICENSE_PENDING.md)。
+PR 使用 [PR 模板](.github/pull_request_template.md)，交付 `REVIEW` 并等待用户审阅，未经用户当次明确授权不得合并或发布（经当次明确授权可由 AI 通过 PR 合并）。新项目规则使用 [可复用 AGENTS](templates/AGENTS.md)。许可证待决定，见 [LICENSE_PENDING.md](LICENSE_PENDING.md)。
 
 ## CI 检查
 
