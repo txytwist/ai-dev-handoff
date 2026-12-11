@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Integrity, fresh-project inheritance, and single-entry rule consistency tests.
+"""Integrity, fresh-project inheritance, and single-Agent rule consistency tests.
 No model invocation, telemetry installation or external repository mutations.
 """
 from pathlib import Path
@@ -33,6 +33,7 @@ def main():
         '简体中文', '结论优先', 'Karpathy四原则', 'NEXT_TASK.md', '里程碑',
         'caveman', 'ponytail', '增量上下文读取', '失效重读', '禁止直接修改main',
         '交叉核验', '每次新会话必须主动读取', '只有用户明确禁用', '加载失败',
+        '单 Agent、单模型',
     ]
     for guide in ['AGENTS.md', 'templates/AGENTS.md']:
         body = (ROOT / guide).read_text()
@@ -47,6 +48,7 @@ def main():
         body = (ROOT / guide).read_text()
         assert '每次交付在 docs/handoff/' not in body, guide
         assert not re.search(r'chatgpt|codex', body, re.I), (guide, 'stale dual-tool reference')
+        assert not re.search(r'双编排|Orchestrator|dual-model orchestration', body, re.I), (guide, 'stale dual-orchestrator reference')
     with tempfile.TemporaryDirectory(prefix='handoff-skills-') as folder:
         fresh = Path(folder)
         subprocess.run(['git', 'init', '-q', str(fresh)], check=True)
@@ -95,7 +97,7 @@ def main():
             assert (disabled / 'AGENTS.md').read_bytes() == original
             assert (disabled / 'NEXT_TASK.md').read_text() == NEXT_TASK_TEMPLATE
             assert not (disabled / 'docs' / 'handoff').exists()
-        print('PASS: default new-project skills, full hashes, single-entry rules, NEXT_TASK-only daily records, explicit opt-out record, no-overwrite, and corruption rejection.')
+        print('PASS: default new-project skills, full hashes, single-Agent rules, NEXT_TASK-only daily records, explicit opt-out record, no-overwrite, and corruption rejection.')
 
 
 if __name__ == '__main__':

@@ -2,11 +2,11 @@
 
 [中文](README.zh-CN.md)
 
-A zero-dependency GitHub-backed ruleset, cross-session state tracker (`NEXT_TASK.md`), engineering guardrails, and vendored Skills (`caveman` / `ponytail`) starter for single-entry AI coding workspaces with dual-model orchestration (such as Antigravity Orchestrator + Gemini Pro).
+A zero-dependency GitHub-backed ruleset, cross-session state tracker (`NEXT_TASK.md`), engineering guardrails, and vendored Skills (`caveman` / `ponytail`) starter for single-Agent, single-model AI coding workspaces.
 
 ## Why it exists
 
-In-session orchestration handles planning, execution, and verification without manual copy-paste between tools. Across separate sessions, devices, or projects, repositories still need:
+A single Agent on a single model handles planning, execution, and verification within one workspace without manual copy-paste between tools. Across separate sessions, devices, or projects, repositories still need:
 
 - **Cross-session continuity**: `NEXT_TASK.md` records current status, PR/branch, verified checks, untested items, next single step, and blockers.
 - **Hard guardrails**: never push directly to `main`, work on feature branches with PRs, require explicit user approval for merge/deploy/publish/delete, and report only observed test results.
